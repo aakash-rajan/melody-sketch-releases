@@ -1,31 +1,31 @@
 # Melody Sketch
 
-A melody sketchpad: one sine voice, custom pitches and grace notes, editable bends, rhythm controls, and WAV/MIDI export.
+Sketch a melody with one sine voice, custom pitches, grace notes, editable bends and rhythm controls. Export it as WAV or MIDI.
 
-## Mac beta 0.8.0-beta.1
+## Mac beta 0.8.1-beta.1
 
-[Download the Mac installer](https://github.com/aakash-rajan/melody-sketch-releases/releases/download/v0.8.0-beta.1/Melody-Sketch-0.8.0-beta.1-macOS-universal-release.pkg) · [Release notes](https://github.com/aakash-rajan/melody-sketch-releases/releases/tag/v0.8.0-beta.1) · [Website and browser instrument](https://melodysketch.in/)
+[Download the Mac installer](https://github.com/aakash-rajan/melody-sketch-releases/releases/download/v0.8.1-beta.1/Melody-Sketch-0.8.1-beta.1-macOS-universal-release.pkg) · [Release notes](https://github.com/aakash-rajan/melody-sketch-releases/releases/tag/v0.8.1-beta.1) · [Browser instrument](https://melodysketch.in/)
 
-One universal installer includes AU, VST3 and standalone for Apple Silicon and Intel. It is signed by Aakash Rajan, notarized by Apple, and has a stapled ticket. The exact package passed automated installation, upgrade, AU/VST3 validation, Gatekeeper and standalone launch checks on both Mac architectures.
+The universal installer includes AU, VST3 and standalone for Apple Silicon and Intel. This update fixes a Mac upgrade error and moves the plug-in listing to **Seventh May Softworks**. The AU and VST3 identifiers and melody engine are unchanged from 0.8.0.
 
-**Early beta: hands-on Logic Pro and Ableton Live verification is still pending.** macOS 11 is the build target; automated checks ran on macOS 15. Older versions remain unverified. Start in a new session or a copy of a project. The [first-run check](https://github.com/aakash-rajan/melody-sketch-releases/releases/download/v0.8.0-beta.1/DAW-First-Run-Check.txt) covers the remaining listening, transport, session and export tests.
+The installer is signed by Aakash Rajan and notarized by Apple with a stapled ticket. It passed Gatekeeper, clean installation, an upgrade from the 0.6 standalone app alone, reinstallation, AU and VST3 validation, standalone launch and removal on Apple Silicon and Intel Macs running macOS 15.
 
-Version 0.8 introduces a shared four-tab layout: Shape, Notes, Rhythm and Ideas. The browser and Mac editor now use consistent controls, clearer values, mixed note-name/cents entry, a simple Export menu, improved Undo and easier kept-idea management. The melody engine is unchanged: Phrase flow, varied main-scale openings, grace notes, bends, custom meter, swing and the root drone remain available. Native musical changes take effect at the next phrase boundary during playback; the browser auditions changes immediately.
+**Hands-on Logic Pro and Ableton Live verification is pending for this beta.** macOS 11 is the build target. Older versions remain unverified. Try a new session or a copy of an existing project. Use the [first-run check](https://github.com/aakash-rajan/melody-sketch-releases/releases/download/v0.8.1-beta.1/DAW-First-Run-Check.txt) to test playback, session recall and export.
 
-The native release is Mac only. The browser instrument works without installation.
+## Get started
 
-## Install
+1. Quit your DAW and the standalone app. Open the downloaded .pkg and follow the installer.
+2. Look for **Seventh May Softworks** in the plug-in browser. In Logic Pro, choose the AU on a software instrument track. In Live, choose the VST3 on a MIDI track. Enable the VST3 system folder and rescan if needed.
+3. Leave DAW sync on and start the host transport. Press Play in Melody Sketch if you need to arm it. No MIDI clip is required. In standalone, choose an audio output and press Play.
 
-Close your DAW, open the downloaded .pkg and follow the standard macOS installer. Logic uses the AU on a software instrument track. Live uses the VST3 on a MIDI track (enable the VST3 system folder and rescan if needed). Leave DAW sync on and press DAW Play; if stopped in the plugin, press Play to arm it; no MIDI clip is required.
-
-For standalone, open Melody Sketch in Applications, choose an audio output and press Play.
+Use Shape, Notes, Rhythm and Ideas to set up phrases and save takes. Musical changes in the native instrument take effect at the next phrase boundary during playback. The browser instrument auditions changes immediately.
 
 ## Support
 
-[Report a bug or ask a question](https://github.com/aakash-rajan/melody-sketch-releases/issues/new/choose). Include your version, system, browser or DAW, and steps to reproduce the problem. Reports are public; do not attach private projects or credentials.
+[Report a bug or ask a question](https://github.com/aakash-rajan/melody-sketch-releases/issues/new/choose). Include your version, system, browser or DAW, and steps to reproduce the problem. Issues are public. Leave out private projects and credentials.
 
-MIDI receivers need a pitch-bend range of ±24 semitones. WAV preserves the exact sine melody, including bends and edits, while excluding the click, root drone, backing tracks and DAW effects. Scale notes are chosen manually; automatic audio-to-scale detection is not included.
+Set MIDI receivers to a pitch bend range of ±24 semitones. WAV preserves the sine melody with bends and edits, excluding the click, root drone, backing tracks and DAW effects. Choose scale notes manually.
 
-Installer SHA-256: `8f57da723fa64a773ed7972fd8d0bc735789fa722a65df4aa6cbc9372e6af419`.
+Installer SHA-256 `6d2cbb7c7986510caf5f6553e52725f1d716b7c24f49a934b43094b8ddac6a2d`
 
-This repository contains public release information and support. GitHub's Source code archives are not the plugin installer and do not contain the private native source.
+GitHub’s automatic source archives contain public release and support files. Use the Mac installer above for the plug-in.
